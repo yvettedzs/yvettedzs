@@ -30,7 +30,7 @@ Simulated three years of daily spend and revenue for Reloom, a fictional second-
 
 <br>  
 
-📊 Marketing Measurement & Budget Allocation Case Study [Repo](https://github.com/yvettedzs/nordvik-marketing-measurement) · [Live demo](https://yvettedzs.github.io/nordvik-marketing-measurement/demo/)  
+📊 **Marketing Measurement & Budget Allocation Case Study** [Repo](https://github.com/yvettedzs/nordvik-marketing-measurement) · [Live demo](https://yvettedzs.github.io/nordvik-marketing-measurement/demo/)  
 `Python · synthetic control · attribution models · MCP`  
 
 <details>  
@@ -83,18 +83,3 @@ Feel free to connect on [LinkedIn](https://www.linkedin.com/in/yvettedezso/). �
 
 
 
-
-<!--
-**yvettedzs/yvettedzs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
